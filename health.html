@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health Pro | Plantilla premium para el sector salud</title>
+  <meta name="description" content="Plantilla Health Pro: landing page profesional y moderna para clínicas, consultorios, odontólogos, psicólogos, fisioterapeutas y laboratorios. Diseño limpio, responsive y listo para personalizar.">
+  <meta name="keywords" content="landing page salud, plantilla clinica, plantilla odontologia, plantilla psicologia, plantilla fisioterapia, web salud">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#2E6FF6">
+
+  <meta property="og:title" content="Health Pro | Plantilla premium para el sector salud">
+  <meta property="og:description" content="Landing page moderna y profesional para negocios de salud. Personalizable en minutos.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="imagenes/health-logo.png" type="image/png">
+  <link rel="stylesheet" href="health.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="header__logo" aria-label="Ir al inicio">
+        <img src="imagenes/health-logo.png" alt="Logotipo de tu negocio de salud" width="160" height="50">
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link">Inicio</a></li>
+          <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
+          <li><a href="#especialidades" class="nav__link">Especialidades</a></li>
+          <li><a href="#equipo" class="nav__link">Equipo</a></li>
+          <li><a href="#testimonios" class="nav__link">Testimonios</a></li>
+          <li><a href="#preguntas-frecuentes" class="nav__link">FAQ</a></li>
+          <li><a href="#contacto" class="nav__link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#cita" class="btn btn--primary btn--sm">Agendar cita</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <p class="eyebrow">ATENCIÓN MÉDICA MODERNA</p>
+          <h1 class="hero__title">Cuidado profesional, cercano y siempre disponible</h1>
+          <p class="hero__text">
+            Una experiencia de atención en salud pensada para generar confianza desde el primer contacto.
+            Agenda tu cita, conoce a nuestros especialistas y recibe seguimiento continuo, todo en un solo lugar.
+          </p>
+          <div class="hero__actions">
+            <a href="#cita" class="btn btn--primary btn--lg">Agendar una cita</a>
+            <a href="#especialidades" class="btn btn--ghost btn--lg">Ver especialidades</a>
+          </div>
+
+          <ul class="hero__trust">
+            <li><span class="hero__trust-dot"></span>Profesionales certificados</li>
+            <li><span class="hero__trust-dot"></span>Datos protegidos y confidenciales</li>
+            <li><span class="hero__trust-dot"></span>Atención personalizada</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal" data-reveal-delay="150">
+          <img src="imagenes/hero-visual.svg" alt="Panel ilustrativo de monitoreo de bienestar" width="560" height="560">
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 60" preserveAspectRatio="none" class="divider__pulse">
+        <path class="divider__pulse-path" d="M0,30 L260,30 L285,8 L312,52 L334,18 L356,30 L1200,30" fill="none" stroke-width="3"/>
+      </svg>
+    </div>
+
+    <section class="section" id="nosotros">
+      <div class="container about">
+        <div class="about__visual reveal">
+          <div class="about__frame">
+            <img src="imagenes/hero-visual.svg" alt="Ilustración representativa del centro de atención" width="480" height="480" loading="lazy">
+          </div>
+        </div>
+
+        <div class="about__content reveal" data-reveal-delay="120">
+          <p class="eyebrow">SOBRE NOSOTROS</p>
+          <h2 class="section__title">Un equipo comprometido con tu bienestar</h2>
+          <p class="section__text">
+            Somos un centro de salud enfocado en ofrecer atención humana, segura y de calidad.
+            Combinamos experiencia clínica con procesos claros para que cada paciente se sienta acompañado
+            en todo momento, desde la primera consulta hasta el seguimiento posterior.
+          </p>
+
+          <ul class="feature-list">
+            <li class="feature-list__item">
+              <span class="feature-list__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 5-3.5 7.5-7 9-3.5-1.5-7-4-7-9V7l7-4z"/></svg>
+              </span>
+              <div>
+                <h3 class="feature-list__title">Confianza</h3>
+                <p class="feature-list__text">Procesos claros y trato transparente en cada etapa de tu atención.</p>
+              </div>
+            </li>
+            <li class="feature-list__item">
+              <span class="feature-list__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M13 2 3 14h7l-1 8 11-14h-7l1-6z"/></svg>
+              </span>
+              <div>
+                <h3 class="feature-list__title">Innovación</h3>
+                <p class="feature-list__text">Herramientas digitales que facilitan agendar, consultar y dar seguimiento.</p>
+              </div>
+            </li>
+            <li class="feature-list__item">
+              <span class="feature-list__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.35-9.5-8.5C.7 9 2 5 5.5 4.2 8 3.6 10 5 12 7c2-2 4-3.4 6.5-2.8C22 5 23.3 9 21.5 12.5 19 16.65 12 21 12 21z"/></svg>
+              </span>
+              <div>
+                <h3 class="feature-list__title">Calidez humana</h3>
+                <p class="feature-list__text">Un equipo que escucha antes de recomendar, sin perder cercanía.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="especialidades">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">ESPECIALIDADES</p>
+          <h2 class="section__title">Servicios pensados para cada etapa de tu salud</h2>
+          <p class="section__text section__text--center">
+            Ajusta esta lista según los servicios reales que ofrece tu negocio: clínica, consultorio,
+            odontología, psicología, fisioterapia, laboratorio o especialidad médica.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card card--service reveal">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.35-9.5-8.5C.7 9 2 5 5.5 4.2 8 3.6 10 5 12 7c2-2 4-3.4 6.5-2.8C22 5 23.3 9 21.5 12.5 19 16.65 12 21 12 21z"/></svg>
+            </span>
+            <h3 class="card__title">Consulta general</h3>
+            <p class="card__text">Valoración integral, diagnóstico y orientación para el cuidado continuo de tu salud.</p>
+            <a href="#cita" class="card__link">Agendar consulta →</a>
+          </article>
+
+          <article class="card card--service reveal" data-reveal-delay="80">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16v4H4V4zm2 6h12l-1.2 9.2A2 2 0 0 1 12.8 21h-1.6a2 2 0 0 1-2-1.8L8 10z"/></svg>
+            </span>
+            <h3 class="card__title">Odontología</h3>
+            <p class="card__text">Tratamientos preventivos y estéticos para el cuidado de tu salud oral.</p>
+            <a href="#cita" class="card__link">Agendar consulta →</a>
+          </article>
+
+          <article class="card card--service reveal" data-reveal-delay="160">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+            </span>
+            <h3 class="card__title">Psicología</h3>
+            <p class="card__text">Acompañamiento profesional en un espacio confidencial y libre de juicios.</p>
+            <a href="#cita" class="card__link">Agendar consulta →</a>
+          </article>
+
+          <article class="card card--service reveal">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 3v6l-3 5v7h18v-7l-3-5V3H6z"/><path d="M9 3h6"/></svg>
+            </span>
+            <h3 class="card__title">Fisioterapia</h3>
+            <p class="card__text">Planes de rehabilitación personalizados para recuperar movilidad y bienestar.</p>
+            <a href="#cita" class="card__link">Agendar consulta →</a>
+          </article>
+
+          <article class="card card--service reveal" data-reveal-delay="80">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 2v6L4 20a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-5-12V2"/><path d="M9 2h6"/></svg>
+            </span>
+            <h3 class="card__title">Laboratorio clínico</h3>
+            <p class="card__text">Exámenes precisos con resultados claros y tiempos de entrega confiables.</p>
+            <a href="#cita" class="card__link">Agendar consulta →</a>
+          </article>
+
+          <article class="card card--service reveal" data-reveal-delay="160">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 5-3.5 7.5-7 9-3.5-1.5-7-4-7-9V7l7-4z"/></svg>
+            </span>
+            <h3 class="card__title">Especialidades médicas</h3>
+            <p class="card__text">Acceso a especialistas certificados según lo que tu tratamiento requiera.</p>
+            <a href="#cita" class="card__link">Agendar consulta →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="equipo">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">EQUIPO</p>
+          <h2 class="section__title">Profesionales certificados a tu disposición</h2>
+          <p class="section__text section__text--center">
+            Reemplaza estos perfiles por tu equipo real: nombre, especialidad y credenciales.
+          </p>
+        </div>
+
+        <div class="grid grid--4">
+          <article class="card card--team reveal">
+            <img class="card--team__avatar" src="imagenes/avatar-team-1.svg" alt="Retrato genérico de profesional de salud" width="120" height="120" loading="lazy">
+            <h3 class="card__title">Nombre del profesional</h3>
+            <p class="card--team__role">Especialidad / Cargo</p>
+            <p class="card--team__meta">Registro profesional N.º ------</p>
+          </article>
+
+          <article class="card card--team reveal" data-reveal-delay="80">
+            <img class="card--team__avatar" src="imagenes/avatar-team-2.svg" alt="Retrato genérico de profesional de salud" width="120" height="120" loading="lazy">
+            <h3 class="card__title">Nombre del profesional</h3>
+            <p class="card--team__role">Especialidad / Cargo</p>
+            <p class="card--team__meta">Registro profesional N.º ------</p>
+          </article>
+
+          <article class="card card--team reveal" data-reveal-delay="160">
+            <img class="card--team__avatar" src="imagenes/avatar-team-3.svg" alt="Retrato genérico de profesional de salud" width="120" height="120" loading="lazy">
+            <h3 class="card__title">Nombre del profesional</h3>
+            <p class="card--team__role">Especialidad / Cargo</p>
+            <p class="card--team__meta">Registro profesional N.º ------</p>
+          </article>
+
+          <article class="card card--team reveal" data-reveal-delay="240">
+            <img class="card--team__avatar" src="imagenes/avatar-team-4.svg" alt="Retrato genérico de profesional de salud" width="120" height="120" loading="lazy">
+            <h3 class="card__title">Nombre del profesional</h3>
+            <p class="card--team__role">Especialidad / Cargo</p>
+            <p class="card--team__meta">Registro profesional N.º ------</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="beneficios">
+      <div class="container benefits">
+        <div class="benefits__content reveal">
+          <p class="eyebrow">BENEFICIOS</p>
+          <h2 class="section__title">Por qué elegir nuestra atención</h2>
+          <p class="section__text">
+            Estos son los diferenciales que puedes personalizar según la propuesta de valor real de tu negocio.
+          </p>
+
+          <ul class="checklist">
+            <li class="checklist__item"><span class="checklist__mark" aria-hidden="true">✓</span>Atención personalizada en cada visita</li>
+            <li class="checklist__item"><span class="checklist__mark" aria-hidden="true">✓</span>Profesionales certificados y en constante formación</li>
+            <li class="checklist__item"><span class="checklist__mark" aria-hidden="true">✓</span>Tecnología segura para el manejo de tu información</li>
+            <li class="checklist__item"><span class="checklist__mark" aria-hidden="true">✓</span>Horarios flexibles y agendamiento en línea</li>
+            <li class="checklist__item"><span class="checklist__mark" aria-hidden="true">✓</span>Seguimiento continuo después de cada consulta</li>
+            <li class="checklist__item"><span class="checklist__mark" aria-hidden="true">✓</span>Ambiente cálido, cómodo y libre de estrés</li>
+          </ul>
+        </div>
+
+        <div class="benefits__visual reveal" data-reveal-delay="150">
+          <div class="glass-panel">
+            <div class="glass-panel__row">
+              <span class="glass-panel__dot"></span>
+              <p>Confidencialidad garantizada en cada proceso</p>
+            </div>
+            <div class="glass-panel__row">
+              <span class="glass-panel__dot"></span>
+              <p>Historial clínico digital siempre disponible</p>
+            </div>
+            <div class="glass-panel__row">
+              <span class="glass-panel__dot"></span>
+              <p>Recordatorios automáticos de tus próximas citas</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats">
+      <div class="container">
+        <div class="stats__grid reveal">
+          <div class="stats__item">
+            <p class="stats__number" data-count="10000" data-suffix="+">0</p>
+            <p class="stats__label">Pacientes atendidos</p>
+          </div>
+          <div class="stats__item">
+            <p class="stats__number" data-count="15">0</p>
+            <p class="stats__label">Años de experiencia</p>
+          </div>
+          <div class="stats__item">
+            <p class="stats__number" data-count="98" data-suffix="%">0</p>
+            <p class="stats__label">Satisfacción de pacientes</p>
+          </div>
+          <div class="stats__item">
+            <p class="stats__number" data-count="24" data-suffix="/7">0</p>
+            <p class="stats__label">Atención de urgencias</p>
+          </div>
+        </div>
+
+        <svg viewBox="0 0 1200 40" preserveAspectRatio="none" class="stats__pulse" aria-hidden="true">
+          <path class="stats__pulse-path" d="M0,20 L500,20 L525,4 L552,36 L574,10 L596,20 L1200,20" fill="none" stroke-width="2.5"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="testimonios">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">TESTIMONIOS</p>
+          <h2 class="section__title">La experiencia de quienes ya confiaron en nosotros</h2>
+        </div>
+
+        <div class="testimonials reveal">
+          <div class="testimonials__track" id="testimonialsTrack">
+            <article class="testimonial">
+              <div class="testimonial__stars" aria-label="Calificación 5 de 5 estrellas">★★★★★</div>
+              <p class="testimonial__quote">
+                “La atención fue clara desde el primer contacto. Me explicaron cada paso y sentí
+                mucha confianza durante todo el proceso.”
+              </p>
+              <div class="testimonial__author">
+                <img src="imagenes/avatar-testimonial-1.svg" alt="Retrato genérico de paciente" width="48" height="48" loading="lazy">
+                <div>
+                  <p class="testimonial__name">Nombre del paciente</p>
+                  <p class="testimonial__role">Paciente</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial">
+              <div class="testimonial__stars" aria-label="Calificación 5 de 5 estrellas">★★★★★</div>
+              <p class="testimonial__quote">
+                “Agendar la cita fue muy sencillo y me contactaron rápido para confirmar el horario.
+                El seguimiento posterior también fue excelente.”
+              </p>
+              <div class="testimonial__author">
+                <img src="imagenes/avatar-testimonial-2.svg" alt="Retrato genérico de paciente" width="48" height="48" loading="lazy">
+                <div>
+                  <p class="testimonial__name">Nombre del paciente</p>
+                  <p class="testimonial__role">Paciente</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial">
+              <div class="testimonial__stars" aria-label="Calificación 5 de 5 estrellas">★★★★★</div>
+              <p class="testimonial__quote">
+                “Se nota el profesionalismo del equipo. Me sentí escuchado y acompañado durante
+                todo mi tratamiento.”
+              </p>
+              <div class="testimonial__author">
+                <img src="imagenes/avatar-testimonial-3.svg" alt="Retrato genérico de paciente" width="48" height="48" loading="lazy">
+                <div>
+                  <p class="testimonial__name">Nombre del paciente</p>
+                  <p class="testimonial__role">Paciente</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="testimonials__controls">
+            <button class="testimonials__btn" id="testimonialPrev" aria-label="Testimonio anterior">‹</button>
+            <div class="testimonials__dots" id="testimonialDots"></div>
+            <button class="testimonials__btn" id="testimonialNext" aria-label="Siguiente testimonio">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="preguntas-frecuentes">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">PREGUNTAS FRECUENTES</p>
+          <h2 class="section__title">Resolvemos tus dudas antes de tu visita</h2>
+        </div>
+
+        <div class="accordion reveal" id="accordion">
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              ¿Cómo puedo agendar una cita?
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__panel">
+              <p>Puedes escribirnos directamente por WhatsApp usando el botón de la sección de citas.
+                Te confirmaremos la disponibilidad en el menor tiempo posible.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              ¿Qué medios de pago aceptan?
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__panel">
+              <p>Aceptamos los medios de pago habilitados por tu negocio: efectivo, tarjeta, transferencia
+                o convenios con entidades. Personaliza esta respuesta según tus opciones reales.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              ¿Atienden casos de urgencia?
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__panel">
+              <p>Contamos con canales de contacto prioritario para urgencias. Indica aquí el protocolo
+                real que aplica en tu centro de atención.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              ¿Qué documentos debo llevar a mi cita?
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__panel">
+              <p>Generalmente solicitamos documento de identidad y, si aplica, tu carné o historial clínico
+                previo. Ajusta este requisito según la normativa de tu servicio.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              ¿Ofrecen atención virtual?
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__panel">
+              <p>Sí, dependiendo de la especialidad ofrecemos la posibilidad de consultas virtuales.
+                Indica aquí si tu negocio cuenta con esta modalidad.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="cita">
+      <div class="container appointment appointment--centered">
+        <div class="appointment__content reveal">
+          <p class="eyebrow">AGENDAR CITA</p>
+          <h2 class="section__title">Reserva tu espacio en pocos minutos</h2>
+          <p class="section__text">
+            Escríbenos por WhatsApp indicando la especialidad y tu disponibilidad. Nuestro equipo
+            confirmará fecha y hora directamente por ese medio.
+          </p>
+
+          <ul class="hero__trust">
+            <li><span class="hero__trust-dot"></span>Respuesta en menos de 24 horas</li>
+            <li><span class="hero__trust-dot"></span>Confirmación directa por WhatsApp</li>
+          </ul>
+
+          <div class="appointment__actions">
+            <a href="https://wa.me/573168115599?text=Hola%2C%20quiero%20agendar%20una%20cita" target="_blank" rel="noopener" class="btn btn--primary btn--lg btn--whatsapp">
+              <svg width="20" height="20" viewBox="0 0 24 24"><path d="M20 4a10 10 0 0 0-16.9 10.6L2 22l7.6-1.1A10 10 0 1 0 20 4z"/></svg>
+              Agendar cita por WhatsApp
+            </a>
+            <a href="https://wa.me/573168115599?text=Hola%2C%20quiero%20más%20información%20sobre%20sus%20servicios" target="_blank" rel="noopener" class="btn btn--ghost btn--lg btn--whatsapp">
+              <svg width="20" height="20" viewBox="0 0 24 24"><path d="M20 4a10 10 0 0 0-16.9 10.6L2 22l7.6-1.1A10 10 0 1 0 20 4z"/></svg>
+              Solicitar más información
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ubicacion">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">UBICACIÓN</p>
+          <h2 class="section__title">Visítanos en nuestra sede</h2>
+        </div>
+
+        <div class="map-placeholder reveal">
+          <iframe
+            src="https://www.google.com/maps?q=4.139616,-73.616343&output=embed"
+            width="100%" height="440" style="border:0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación en Google Maps">
+          </iframe>
+        </div>
+        <p class="map-placeholder__link">
+          <a href="https://maps.app.goo.gl/rXcwX6qT2mp8U73i9" target="_blank" rel="noopener">Abrir en Google Maps →</a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contacto">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="imagenes/health-logo.png" alt="Logotipo de tu negocio de salud" width="150" height="47">
+        <p class="footer__text">
+          Plantilla premium para negocios de salud: clínicas, consultorios, odontólogos, psicólogos,
+          fisioterapeutas, laboratorios y especialistas médicos.
+        </p>
+        <div class="footer__social" aria-label="Redes sociales">
+          <a href="#" aria-label="Facebook" class="footer__social-link">
+            <svg viewBox="0 0 24 24"><path d="M13 22v-8h3l1-4h-4V7c0-1.1.9-2 2-2h2V1h-2a5 5 0 0 0-5 5v4H7v4h3v8z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="footer__social-link">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          </a>
+          <a href="https://wa.me/573168115599" target="_blank" rel="noopener" aria-label="WhatsApp" class="footer__social-link">
+            <svg viewBox="0 0 24 24"><path d="M20 4a10 10 0 0 0-16.9 10.6L2 22l7.6-1.1A10 10 0 1 0 20 4z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__title">Enlaces</h3>
+        <ul>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#especialidades">Especialidades</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__title">Especialidades</h3>
+        <ul>
+          <li><a href="#especialidades">Consulta general</a></li>
+          <li><a href="#especialidades">Odontología</a></li>
+          <li><a href="#especialidades">Psicología</a></li>
+          <li><a href="#especialidades">Fisioterapia</a></li>
+          <li><a href="#especialidades">Laboratorio clínico</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__title">Contacto</h3>
+        <ul>
+          <li>Dirección de tu sede</li>
+          <li>+00 000 000 0000</li>
+          <li>contacto@tudominio.com</li>
+          <li>Lunes a sábado, horario de atención</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© <span id="year"></span> Health Pro. Plantilla lista para personalizar.</p>
+        <div class="footer__legal">
+          <a href="#">Política de privacidad</a>
+          <a href="#">Términos y condiciones</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/573168115599" target="_blank" rel="noopener" class="floating-btn floating-btn--whatsapp" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M20 4a10 10 0 0 0-16.9 10.6L2 22l7.6-1.1A10 10 0 1 0 20 4z"/></svg>
+  </a>
+
+  <button class="floating-btn floating-btn--top" id="backToTop" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="health.js"></script>
+</body>
+</html>

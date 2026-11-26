@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plataforma Educativa | Aprende, crece y avanza</title>
+<meta name="description" content="Plataforma educativa moderna con programas, cursos y certificaciones diseñados para impulsar tu crecimiento profesional. Aprende a tu ritmo con mentores expertos.">
+<meta name="keywords" content="educación, cursos online, plataforma educativa, universidad, instituto, formación profesional">
+<meta name="author" content="Devlyst">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Plataforma Educativa | Aprende, crece y avanza">
+<meta property="og:description" content="Programas y cursos diseñados para impulsar tu crecimiento profesional.">
+<meta property="og:type" content="website">
+
+<!-- Tipografia -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="education.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+<!-- =====================================================================
+     HEADER
+     ===================================================================== -->
+<header class="header" data-header>
+  <div class="container header-inner">
+    <a href="#inicio" class="logo" aria-label="Ir al inicio">
+      <img src="assets/logo.svg" alt="Logotipo de la institución" width="160" height="40">
+    </a>
+
+    <nav class="nav" data-nav>
+      <ul class="nav-links">
+        <li><a href="#programas">Programas</a></li>
+        <li><a href="#cursos">Cursos</a></li>
+        <li><a href="#metodologia">Metodología</a></li>
+        <li><a href="#profesores">Profesores</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#cta" class="btn btn-ghost btn-sm">Ingresar</a>
+      <a href="#cta" class="btn btn-primary btn-sm">Inscríbete</a>
+      <button class="menu-toggle" data-menu-toggle aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===================================================================
+       HERO
+       =================================================================== -->
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-copy" data-reveal>
+        <span class="eyebrow">Educación para el mundo real</span>
+        <h1 class="hero-title">Aprende habilidades que <span class="text-gradient">transforman</span> tu futuro</h1>
+        <p class="hero-lede">Programas y cursos diseñados con expertos de la industria para que avances a tu propio ritmo, con acompañamiento real y proyectos que se sienten como el trabajo del día a día.</p>
+        <div class="hero-cta">
+          <a href="#programas" class="btn btn-primary">Explorar programas</a>
+          <a href="#metodologia" class="btn btn-ghost">Cómo funciona</a>
+        </div>
+        <div class="hero-trust">
+          <div class="avatars">
+            <img src="assets/avatar-1.svg" alt="" width="34" height="34" loading="lazy">
+            <img src="assets/avatar-2.svg" alt="" width="34" height="34" loading="lazy">
+            <img src="assets/avatar-3.svg" alt="" width="34" height="34" loading="lazy">
+          </div>
+          <span>Más de 12,000 estudiantes ya están avanzando</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal data-reveal-delay="2">
+        <img src="assets/hero-illustration.svg" alt="Ilustración de estudiante avanzando en su aprendizaje" class="hero-illustration" width="560" height="560">
+
+        <div class="floating-stat stat-a">
+          <div>
+            <div class="num">94%</div>
+            <div class="label">Tasa de finalización</div>
+          </div>
+        </div>
+        <div class="floating-stat stat-b">
+          <div>
+            <div class="num">+180</div>
+            <div class="label">Cursos activos</div>
+          </div>
+        </div>
+        <div class="floating-stat stat-c">
+          <div>
+            <div class="num">4.8</div>
+            <div class="label">Calificación promedio</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-cue">
+      <span>Desplázate</span>
+      <span class="line"></span>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       LOGOS / ALIANZAS BREVES
+       =================================================================== -->
+  <section class="logos-bar">
+    <div class="container">
+      <p>Certificaciones reconocidas por organizaciones líderes</p>
+      <div class="logos-row">
+        <img src="assets/partner-1.svg" alt="Aliado 1" width="140" height="48" loading="lazy">
+        <img src="assets/partner-2.svg" alt="Aliado 2" width="140" height="48" loading="lazy">
+        <img src="assets/partner-3.svg" alt="Aliado 3" width="140" height="48" loading="lazy">
+        <img src="assets/partner-4.svg" alt="Aliado 4" width="140" height="48" loading="lazy">
+        <img src="assets/partner-5.svg" alt="Aliado 5" width="140" height="48" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       CATEGORIAS DE PROGRAMAS
+       =================================================================== -->
+  <section class="section" id="programas">
+    <div class="container">
+      <div class="section-head center" data-reveal>
+        <span class="eyebrow">Areas de estudio</span>
+        <h2 class="section-title">Elige el camino que quieres recorrer</h2>
+        <p class="section-desc">Seis grandes áreas con programas cortos, técnicos y avanzados para cada etapa de tu formación.</p>
+      </div>
+
+      <div class="categories-grid">
+        <article class="category-card" data-reveal>
+          <div class="category-icon">
+            <img src="assets/icon-code.svg" alt="" width="28" height="28">
+          </div>
+          <h3>Tecnología y Desarrollo</h3>
+          <p>Programación, datos y producto para construir el software del mañana.</p>
+          <div class="category-meta"><span>32 programas</span><span>→</span></div>
+        </article>
+
+        <article class="category-card" data-reveal data-reveal-delay="1">
+          <div class="category-icon">
+            <img src="assets/icon-business.svg" alt="" width="28" height="28">
+          </div>
+          <h3>Negocios y Liderazgo</h3>
+          <p>Estrategia, finanzas y gestión de equipos para liderar con criterio.</p>
+          <div class="category-meta"><span>28 programas</span><span>→</span></div>
+        </article>
+
+        <article class="category-card" data-reveal data-reveal-delay="2">
+          <div class="category-icon">
+            <img src="assets/icon-design.svg" alt="" width="28" height="28">
+          </div>
+          <h3>Diseño y Creatividad</h3>
+          <p>Diseño digital, marca e innovación centrada en las personas.</p>
+          <div class="category-meta"><span>24 programas</span><span>→</span></div>
+        </article>
+
+        <article class="category-card" data-reveal>
+          <div class="category-icon">
+            <img src="assets/icon-languages.svg" alt="" width="28" height="28">
+          </div>
+          <h3>Idiomas</h3>
+          <p>Comunicación efectiva para entornos globales y multiculturales.</p>
+          <div class="category-meta"><span>18 programas</span><span>→</span></div>
+        </article>
+
+        <article class="category-card" data-reveal data-reveal-delay="1">
+          <div class="category-icon">
+            <img src="assets/icon-science.svg" alt="" width="28" height="28">
+          </div>
+          <h3>Ciencia y Datos</h3>
+          <p>Investigación aplicada, analítica y pensamiento cuantitativo.</p>
+          <div class="category-meta"><span>21 programas</span><span>→</span></div>
+        </article>
+
+        <article class="category-card" data-reveal data-reveal-delay="2">
+          <div class="category-icon">
+            <img src="assets/icon-health.svg" alt="" width="28" height="28">
+          </div>
+          <h3>Salud y Bienestar</h3>
+          <p>Formación técnica y profesional para el sector de la salud.</p>
+          <div class="category-meta"><span>16 programas</span><span>→</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       CURSOS DESTACADOS (marketplace)
+       =================================================================== -->
+  <section class="section" id="cursos">
+    <div class="container">
+      <div class="courses-head" data-reveal>
+        <div class="section-head">
+          <span class="eyebrow">Catálogo</span>
+          <h2 class="section-title">Cursos destacados esta semana</h2>
+        </div>
+        <div class="courses-filter">
+          <button class="filter-chip is-active" data-filter="todos">Todos</button>
+          <button class="filter-chip" data-filter="tecnologia">Tecnología</button>
+          <button class="filter-chip" data-filter="negocios">Negocios</button>
+          <button class="filter-chip" data-filter="diseno">Diseño</button>
+        </div>
+      </div>
+
+      <div class="courses-grid">
+        <article class="course-card" data-reveal data-course-category="tecnologia">
+          <div class="course-thumb">
+            <span class="course-badge">Nuevo</span>
+            <img data-src="assets/course-1.svg" alt="Curso de desarrollo web" width="400" height="240" loading="lazy">
+          </div>
+          <div class="course-body">
+            <span class="course-category">Tecnología</span>
+            <h3 class="course-title">Desarrollo Web Moderno</h3>
+            <div class="course-meta"><span>8 semanas</span><span class="rating">★ 4.9</span></div>
+          </div>
+        </article>
+
+        <article class="course-card" data-reveal data-reveal-delay="1" data-course-category="negocios">
+          <div class="course-thumb">
+            <span class="course-badge">Popular</span>
+            <img data-src="assets/course-2.svg" alt="Curso de gestión de proyectos" width="400" height="240" loading="lazy">
+          </div>
+          <div class="course-body">
+            <span class="course-category">Negocios</span>
+            <h3 class="course-title">Gestión Ágil de Proyectos</h3>
+            <div class="course-meta"><span>6 semanas</span><span class="rating">★ 4.8</span></div>
+          </div>
+        </article>
+
+        <article class="course-card" data-reveal data-reveal-delay="2" data-course-category="diseno">
+          <div class="course-thumb">
+            <span class="course-badge">Bestseller</span>
+            <img data-src="assets/course-3.svg" alt="Curso de diseño de producto" width="400" height="240" loading="lazy">
+          </div>
+          <div class="course-body">
+            <span class="course-category">Diseño</span>
+            <h3 class="course-title">Diseño de Producto Digital</h3>
+            <div class="course-meta"><span>10 semanas</span><span class="rating">★ 4.9</span></div>
+          </div>
+        </article>
+
+        <article class="course-card" data-reveal data-reveal-delay="3" data-course-category="tecnologia">
+          <div class="course-thumb">
+            <img data-src="assets/course-4.svg" alt="Curso de análisis de datos" width="400" height="240" loading="lazy">
+          </div>
+          <div class="course-body">
+            <span class="course-category">Tecnología</span>
+            <h3 class="course-title">Análisis de Datos con Python</h3>
+            <div class="course-meta"><span>9 semanas</span><span class="rating">★ 4.7</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       METODOLOGIA — recorrido visual
+       =================================================================== -->
+  <section class="section" id="metodologia">
+    <div class="container">
+      <div class="journey">
+        <div class="section-head center" data-reveal>
+          <span class="eyebrow">Cómo aprendes aquí</span>
+          <h2 class="section-title">Un recorrido, no una lista de pasos</h2>
+          <p class="section-desc">Cada etapa te acerca un poco más a aplicar lo aprendido en proyectos reales.</p>
+        </div>
+
+        <div class="journey-map">
+          <svg class="journey-path" data-journey-path viewBox="0 0 1200 260" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M60 60 C 260 180, 380 -20, 560 100 S 900 220, 1140 70" />
+          </svg>
+
+          <div class="journey-stops">
+            <div class="journey-stop" data-journey-stop>
+              <div class="journey-marker">01</div>
+              <h4>Explora</h4>
+              <p>Descubre el programa ideal según tu nivel y tus metas de crecimiento.</p>
+            </div>
+            <div class="journey-stop" data-journey-stop>
+              <div class="journey-marker">02</div>
+              <h4>Practica</h4>
+              <p>Resuelve retos reales guiado por mentores activos en la industria.</p>
+            </div>
+            <div class="journey-stop" data-journey-stop>
+              <div class="journey-marker">03</div>
+              <h4>Conecta</h4>
+              <p>Comparte avances con una comunidad que aprende contigo.</p>
+            </div>
+            <div class="journey-stop" data-journey-stop>
+              <div class="journey-marker">04</div>
+              <h4>Certifica</h4>
+              <p>Obtén una certificación reconocida y da el siguiente paso profesional.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       PROFESORES
+       =================================================================== -->
+  <section class="section" id="profesores">
+    <div class="container">
+      <div class="section-head center" data-reveal>
+        <span class="eyebrow">Mentores</span>
+        <h2 class="section-title">Aprende de quienes ya lo hicieron</h2>
+        <p class="section-desc">Un cuerpo docente activo en la industria, no solo en el aula.</p>
+      </div>
+
+      <div class="teachers-grid">
+        <article class="teacher-card" data-reveal>
+          <div class="teacher-photo">
+            <span class="teacher-tag">Tecnología</span>
+            <img src="assets/avatar-1.svg" alt="Retrato ilustrado de mentor de tecnología" width="200" height="200" loading="lazy">
+          </div>
+          <h4>Mentor de Desarrollo</h4>
+          <span>12 años de experiencia</span>
+        </article>
+
+        <article class="teacher-card" data-reveal data-reveal-delay="1">
+          <div class="teacher-photo">
+            <span class="teacher-tag">Negocios</span>
+            <img src="assets/avatar-2.svg" alt="Retrato ilustrado de mentora de negocios" width="200" height="200" loading="lazy">
+          </div>
+          <h4>Mentora de Estrategia</h4>
+          <span>9 años de experiencia</span>
+        </article>
+
+        <article class="teacher-card" data-reveal data-reveal-delay="2">
+          <div class="teacher-photo">
+            <span class="teacher-tag">Diseño</span>
+            <img src="assets/avatar-3.svg" alt="Retrato ilustrado de mentor de diseño" width="200" height="200" loading="lazy">
+          </div>
+          <h4>Mentor de Producto</h4>
+          <span>10 años de experiencia</span>
+        </article>
+
+        <article class="teacher-card" data-reveal data-reveal-delay="3">
+          <div class="teacher-photo">
+            <span class="teacher-tag">Datos</span>
+            <img src="assets/avatar-5.svg" alt="Retrato ilustrado de mentora de datos" width="200" height="200" loading="lazy">
+          </div>
+          <h4>Mentora de Analítica</h4>
+          <span>7 años de experiencia</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       ESTADISTICAS
+       =================================================================== -->
+  <section class="section">
+    <div class="container">
+      <div class="stats-band" data-reveal>
+        <div class="stat-item">
+          <div class="stat-number"><span data-counter="12400">0</span>+</div>
+          <div class="stat-label">Estudiantes activos</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><span data-counter="180">0</span>+</div>
+          <div class="stat-label">Cursos disponibles</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><span data-counter="94">0</span>%</div>
+          <div class="stat-label">Tasa de finalización</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><span data-counter="4.8" data-counter-decimals="1">0</span></div>
+          <div class="stat-label">Calificación promedio</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       BENEFICIOS
+       =================================================================== -->
+  <section class="section">
+    <div class="container">
+      <div class="benefits-layout">
+        <div data-reveal>
+          <div class="section-head">
+            <span class="eyebrow">Por qué aquí</span>
+            <h2 class="section-title">Una experiencia pensada para que termines lo que empiezas</h2>
+          </div>
+
+          <div class="benefits-list">
+            <div class="benefit-item">
+              <div class="benefit-icon">
+                <img src="assets/icon-design.svg" alt="" width="24" height="24">
+              </div>
+              <div>
+                <h4>Aprendizaje flexible</h4>
+                <p>Estudia desde cualquier lugar, a la velocidad que se ajuste a tu vida.</p>
+              </div>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-icon">
+                <img src="assets/icon-business.svg" alt="" width="24" height="24">
+              </div>
+              <div>
+                <h4>Acompañamiento cercano</h4>
+                <p>Mentores disponibles para resolver dudas y revisar tu progreso.</p>
+              </div>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-icon">
+                <img src="assets/icon-code.svg" alt="" width="24" height="24">
+              </div>
+              <div>
+                <h4>Proyectos reales</h4>
+                <p>Construye un portafolio que demuestre lo que sabes hacer.</p>
+              </div>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-icon">
+                <img src="assets/icon-science.svg" alt="" width="24" height="24">
+              </div>
+              <div>
+                <h4>Certificación reconocida</h4>
+                <p>Respaldo formal que suma valor a tu perfil profesional.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="benefits-visual" data-reveal data-reveal-delay="2">
+          <img data-src="assets/course-2.svg" alt="Ilustración de estudiantes colaborando en un proyecto" width="600" height="750" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       TESTIMONIOS
+       =================================================================== -->
+  <section class="section" id="testimonios">
+    <div class="container">
+      <div class="testimonials" data-reveal>
+        <div class="section-head center">
+          <span class="eyebrow">Historias reales</span>
+          <h2 class="section-title">Lo que dicen quienes ya avanzaron</h2>
+        </div>
+
+        <div class="carousel">
+          <div class="carousel-track" data-carousel-track>
+            <div class="testimonial-slide" data-carousel-slide>
+              <img src="assets/avatar-4.svg" alt="Retrato ilustrado de estudiante" width="96" height="96" loading="lazy">
+              <div>
+                <p class="testimonial-quote">"Pasé de no saber programar a construir mi primer proyecto en ocho semanas. El acompañamiento marcó la diferencia."</p>
+                <div class="testimonial-author">Estudiante de Desarrollo Web</div>
+                <div class="testimonial-role">Egresado, promoción reciente</div>
+              </div>
+            </div>
+            <div class="testimonial-slide" data-carousel-slide>
+              <img src="assets/avatar-1.svg" alt="Retrato ilustrado de estudiante" width="96" height="96" loading="lazy">
+              <div>
+                <p class="testimonial-quote">"La metodología por proyectos me permitió aplicar lo aprendido de inmediato en mi trabajo."</p>
+                <div class="testimonial-author">Estudiante de Gestión de Proyectos</div>
+                <div class="testimonial-role">Egresada, promoción reciente</div>
+              </div>
+            </div>
+            <div class="testimonial-slide" data-carousel-slide>
+              <img src="assets/avatar-2.svg" alt="Retrato ilustrado de estudiante" width="96" height="96" loading="lazy">
+              <div>
+                <p class="testimonial-quote">"Los mentores realmente conocen la industria. Sus consejos valían tanto como el contenido del curso."</p>
+                <div class="testimonial-author">Estudiante de Diseño de Producto</div>
+                <div class="testimonial-role">Egresado, promoción reciente</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-controls">
+            <button class="carousel-btn" data-carousel-prev aria-label="Testimonio anterior">‹</button>
+            <div class="carousel-dots" data-carousel-dots></div>
+            <button class="carousel-btn" data-carousel-next aria-label="Testimonio siguiente">›</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       CERTIFICACIONES / ALIANZAS
+       =================================================================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head center" data-reveal>
+        <span class="eyebrow">Respaldo</span>
+        <h2 class="section-title">Certificaciones y alianzas</h2>
+      </div>
+      <div class="certifications-grid" data-reveal>
+        <div class="certification-item"><img src="assets/partner-1.svg" alt="Alianza 1" width="140" height="48" loading="lazy"></div>
+        <div class="certification-item"><img src="assets/partner-2.svg" alt="Alianza 2" width="140" height="48" loading="lazy"></div>
+        <div class="certification-item"><img src="assets/partner-3.svg" alt="Alianza 3" width="140" height="48" loading="lazy"></div>
+        <div class="certification-item"><img src="assets/partner-4.svg" alt="Alianza 4" width="140" height="48" loading="lazy"></div>
+        <div class="certification-item"><img src="assets/partner-5.svg" alt="Alianza 5" width="140" height="48" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       CTA FINAL
+       =================================================================== -->
+  <section class="section" id="cta">
+    <div class="container">
+      <div class="cta-final" data-reveal>
+        <h2>Tu próximo paso empieza hoy</h2>
+        <p>Únete a una comunidad que aprende, practica y avanza junta. El primer módulo es gratuito.</p>
+        <div class="hero-cta">
+          <a href="#programas" class="btn btn-light">Ver programas</a>
+          <a href="https://wa.me/573168115599" target="_blank" rel="noopener" class="btn btn-ghost" style="border-color: rgba(255,255,255,0.4); color:#fff;">Hablar por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- =====================================================================
+     FOOTER
+     ===================================================================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#inicio" class="logo"><img src="assets/logo.svg" alt="Logotipo de la institución" width="150" height="38"></a>
+        <p>Plataforma educativa dedicada a formar profesionales listos para el mundo real, a través de programas prácticos y mentoría activa.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="YouTube">yt</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h5>Programas</h5>
+        <ul>
+          <li><a href="#programas">Tecnología</a></li>
+          <li><a href="#programas">Negocios</a></li>
+          <li><a href="#programas">Diseño</a></li>
+          <li><a href="#programas">Idiomas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Institución</h5>
+        <ul>
+          <li><a href="#metodologia">Metodología</a></li>
+          <li><a href="#profesores">Profesores</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Contacto</h5>
+        <ul>
+          <li><a href="https://wa.me/573168115599" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:contacto@tudominio.com">contacto@tudominio.com</a></li>
+          <li><a href="#">Aviso de privacidad</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span data-current-year>2026</span> Nombre de tu institución. Todos los derechos reservados.</span>
+      <div class="footer-legal">
+        <a href="#">Términos</a>
+        <a href="#">Privacidad</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- =====================================================================
+     BOTON FLOTANTE DE WHATSAPP Y VOLVER ARRIBA
+     ===================================================================== -->
+<a href="https://wa.me/573168115599" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.5.1-.3-.1-1.2-.4-2.2-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.3 0-.5 0-.1-.6-1.5-.9-2-.2-.5-.5-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.3 0 1.4 1 2.7 1.1 2.9.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.6-.7 1.9-1.3.2-.6.2-1.1.1-1.3 0-.1-.2-.2-.5-.3Z" fill="#fff"/>
+    <path d="M12 3a9 9 0 0 0-7.6 13.8L3 21l4.3-1.4A9 9 0 1 0 12 3Z" stroke="#fff" stroke-width="1.4"/>
+  </svg>
+</a>
+
+<button class="back-to-top" data-back-to-top aria-label="Volver arriba">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</button>
+
+<script src="education.js"></script>
+</body>
+</html>

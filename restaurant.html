@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant Prime — Plantilla Premium para Restaurantes</title>
+<meta name="description" content="Plantilla web premium para restaurantes, cafeterías, pizzerías y negocios gastronómicos. Menú interactivo, galería y reservas.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;1,9..144,450&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="restaurant.css">
+</head>
+<body>
+
+<button id="backToTop" class="back-to-top" aria-label="Volver arriba">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 19V5M12 5L5 12M12 5L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<a href="https://wa.me/573168115599" class="float-btn float-whatsapp" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.394.7 4.62 1.91 6.49L4 29l7.72-1.87A11.94 11.94 0 0 0 16 27c6.627 0 12-5.373 12-12S22.628 3 16.001 3Zm0 21.6c-1.86 0-3.598-.51-5.09-1.4l-.365-.216-4.583 1.11 1.128-4.463-.238-.383A9.55 9.55 0 0 1 5.4 15c0-5.85 4.75-10.6 10.6-10.6S26.6 9.15 26.6 15 21.85 24.6 16 24.6Zm5.79-7.94c-.317-.159-1.874-.925-2.165-1.031-.29-.106-.501-.159-.712.159-.211.318-.817 1.031-1.002 1.243-.185.212-.37.238-.687.08-.317-.16-1.338-.494-2.548-1.575-.942-.84-1.578-1.878-1.763-2.196-.185-.318-.02-.49.139-.648.143-.142.317-.37.476-.556.159-.185.211-.318.317-.53.106-.211.053-.397-.026-.556-.08-.159-.712-1.718-.976-2.352-.257-.617-.518-.534-.712-.544-.185-.009-.396-.011-.607-.011-.211 0-.554.08-.844.397-.29.318-1.107 1.083-1.107 2.64 0 1.558 1.133 3.063 1.291 3.275.159.212 2.23 3.406 5.405 4.777.755.326 1.345.52 1.805.665.758.241 1.449.207 1.995.126.609-.091 1.874-.766 2.138-1.507.264-.74.264-1.375.185-1.507-.08-.132-.29-.212-.607-.37Z"/></svg>
+</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#inicio" class="logo" aria-label="Inicio">
+      <img src="assets/logo.svg" alt="Logotipo del restaurante" class="logo-img">
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#historia">Historia</a>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#menu">Menú</a>
+      <a href="#galeria">Galería</a>
+      <a href="#testimonios">Testimonios</a>
+      <a href="#ubicacion">Ubicación</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#reservar" class="btn btn-outline btn-sm">Reservar</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+  <div class="hero-media">
+    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1920&auto=format&fit=crop" alt="Plato principal servido de forma elegante" class="hero-img">
+    <div class="hero-scrim"></div>
+  </div>
+
+  <div class="hero-ticket" aria-hidden="true">
+    <span>ESPECIALIDAD DEL DÍA</span>
+    <span class="ticket-dot"></span>
+    <span>RESERVAS ABIERTAS</span>
+    <span class="ticket-dot"></span>
+    <span>COCINA EN VIVO</span>
+    <span class="ticket-dot"></span>
+  </div>
+
+  <div class="hero-content">
+    <p class="eyebrow">Cocina de autor &mdash; Experiencia gastronómica</p>
+    <h1 class="hero-title">El sabor<br><em>se sirve</em><br>con carácter</h1>
+    <p class="hero-sub">Ingredientes de temporada, técnica precisa y una mesa pensada para quedarse un poco más de tiempo.</p>
+    <div class="hero-actions">
+      <a href="#menu" class="btn btn-primary">Ver Menú</a>
+      <a href="#reservar" class="btn btn-ghost">Reservar Mesa</a>
+    </div>
+  </div>
+
+  <a href="#historia" class="hero-scroll" aria-label="Desplázate hacia abajo">
+    <span></span>
+  </a>
+</section>
+
+<section class="historia" id="historia">
+  <div class="historia-media">
+    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1400&auto=format&fit=crop" alt="Chef preparando un plato en cocina" loading="lazy">
+  </div>
+  <div class="historia-text">
+    <p class="eyebrow eyebrow-dark">Nuestra historia</p>
+    <h2>Una cocina que nace<br>de lo simple.</h2>
+    <p class="lead">Todo comenzó con una idea sencilla: cocinar con respeto por el producto y servir cada plato como si fuera el único de la noche.</p>
+    <blockquote>
+      "No perseguimos tendencias, perseguimos sabor."
+    </blockquote>
+    <p>Hoy seguimos la misma filosofía: ingredientes de proximidad, técnicas clásicas y un equipo que disfruta lo que hace. Cada visita es una invitación a sentarse, respirar y disfrutar sin prisa.</p>
+  </div>
+</section>
+
+<section class="especialidades" id="especialidades">
+  <div class="section-head">
+    <p class="eyebrow eyebrow-dark">Lo que nos distingue</p>
+    <h2>Especialidades de la casa</h2>
+  </div>
+
+  <div class="especialidades-grid">
+    <article class="spec-card spec-card--tall">
+      <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?q=80&w=1000&auto=format&fit=crop" alt="Plato de carne a la parrilla con guarniciones" loading="lazy">
+      <div class="spec-info">
+        <span class="tag tag-bestseller">Más vendido</span>
+        <h3>Corte a la parrilla</h3>
+        <p>Cocción lenta, sellado perfecto y guarniciones de temporada.</p>
+        <span class="price">$68.000</span>
+      </div>
+    </article>
+
+    <article class="spec-card">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1000&auto=format&fit=crop" alt="Pasta artesanal con salsa cremosa" loading="lazy">
+      <div class="spec-info">
+        <h3>Pasta de la casa</h3>
+        <p>Elaborada a diario con receta tradicional.</p>
+        <span class="price">$42.000</span>
+      </div>
+    </article>
+
+    <article class="spec-card">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1000&auto=format&fit=crop" alt="Postre artesanal de temporada" loading="lazy">
+      <div class="spec-info">
+        <span class="tag tag-new">Nuevo</span>
+        <h3>Postre de temporada</h3>
+        <p>Cambia cada mes según el mejor producto disponible.</p>
+        <span class="price">$24.000</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="menu-section" id="menu">
+  <div class="section-head section-head--light">
+    <p class="eyebrow">Carta</p>
+    <h2>Menú interactivo</h2>
+    <p class="section-sub">Selecciona una categoría para explorar los platos disponibles.</p>
+  </div>
+
+  <div class="menu-tabs" id="menuTabs" role="tablist" aria-label="Categorías del menú">
+    <button class="menu-tab is-active" data-cat="entradas" role="tab" aria-selected="true">Entradas</button>
+    <button class="menu-tab" data-cat="fuertes" role="tab" aria-selected="false">Platos Fuertes</button>
+    <button class="menu-tab" data-cat="hamburguesas" role="tab" aria-selected="false">Hamburguesas</button>
+    <button class="menu-tab" data-cat="pizzas" role="tab" aria-selected="false">Pizzas</button>
+    <button class="menu-tab" data-cat="bebidas" role="tab" aria-selected="false">Bebidas</button>
+    <button class="menu-tab" data-cat="postres" role="tab" aria-selected="false">Postres</button>
+  </div>
+
+  <div class="menu-grid" id="menuGrid"></div>
+</section>
+
+<section class="galeria" id="galeria">
+  <div class="section-head">
+    <p class="eyebrow eyebrow-dark">Ambiente</p>
+    <h2>Galería</h2>
+  </div>
+  <div class="masonry" id="masonryGrid">
+    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=800&auto=format&fit=crop" alt="Detalle de plato servido" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop" alt="Plato principal con presentación elegante" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?q=80&w=800&auto=format&fit=crop" alt="Interior del restaurante" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=800&auto=format&fit=crop" alt="Chef trabajando en cocina" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=700&auto=format&fit=crop" alt="Mesa servida" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?q=80&w=800&auto=format&fit=crop" alt="Ambiente del salón" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?q=80&w=800&auto=format&fit=crop" alt="Copa de vino en mesa" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?q=80&w=800&auto=format&fit=crop" alt="Detalle de postre" loading="lazy">
+  </div>
+</section>
+
+<section class="info-section" id="ubicacion">
+  <div class="horarios">
+    <p class="eyebrow">Horario de atención</p>
+    <h2>Te esperamos</h2>
+    <ul class="hours-list">
+      <li><span>Lunes &mdash; Jueves</span><span class="dots"></span><span>12:00 &mdash; 22:00</span></li>
+      <li><span>Viernes &mdash; Sábado</span><span class="dots"></span><span>12:00 &mdash; 23:30</span></li>
+      <li><span>Domingo</span><span class="dots"></span><span>12:00 &mdash; 21:00</span></li>
+    </ul>
+    <p class="address-note">Dirección de ejemplo, Ciudad<br>Reemplaza estos datos por la información real del negocio.</p>
+    <div class="info-actions">
+      <a href="tel:+573168115599" class="btn btn-outline btn-sm">Llamar ahora</a>
+      <a href="https://wa.me/573168115599" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Escribir por WhatsApp</a>
+    </div>
+  </div>
+
+  <div class="mapa">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3000!2d-75.0!3d4.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNMKwMDAnMDAuMCJOIDc1wrAwMCcwMC4wIlc!5e0!3m2!1ses!2sco!4v0000000000"
+      width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade" title="Ubicación del restaurante"></iframe>
+  </div>
+</section>
+
+<section class="testimonios" id="testimonios">
+  <div class="section-head">
+    <p class="eyebrow eyebrow-dark">Lo que dicen</p>
+    <h2>Testimonios</h2>
+  </div>
+
+  <div class="testi-track" id="testiTrack">
+    <blockquote class="testi-card">
+      <p>“Cada plato se siente pensado. El servicio acompaña sin interrumpir la conversación.”</p>
+      <cite>— Cliente frecuente</cite>
+    </blockquote>
+    <blockquote class="testi-card">
+      <p>“Volvemos por la calidez del lugar tanto como por la comida.”</p>
+      <cite>— Reseña de cliente</cite>
+    </blockquote>
+    <blockquote class="testi-card">
+      <p>“El menú cambia lo suficiente para siempre encontrar algo nuevo que probar.”</p>
+      <cite>— Reseña de cliente</cite>
+    </blockquote>
+  </div>
+
+  <div class="testi-dots" id="testiDots"></div>
+</section>
+
+<section class="cta-final" id="reservar">
+  <div class="cta-inner">
+    <p class="eyebrow">Reserva tu mesa</p>
+    <h2>Una buena mesa<br>se aparta con tiempo.</h2>
+    <div class="hero-actions">
+      <a href="https://wa.me/573168115599" target="_blank" rel="noopener" class="btn btn-primary">Reservar por WhatsApp</a>
+      <a href="tel:+573168115599" class="btn btn-ghost">Llamar ahora</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="assets/logo.svg" alt="Logotipo del restaurante" class="logo-img logo-img--footer">
+      <p>Cocina de autor con ingredientes de temporada, en un espacio pensado para compartir.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navegación</h4>
+      <a href="#historia">Historia</a>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#menu">Menú</a>
+      <a href="#galeria">Galería</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <a href="tel:+573168115599">+57 316 811 5599</a>
+      <a href="https://wa.me/573168115599" target="_blank" rel="noopener">WhatsApp</a>
+      <span>Dirección de ejemplo, Ciudad</span>
+    </div>
+
+    <div class="footer-col">
+      <h4>Síguenos</h4>
+      <div class="social-row">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="TikTok">TT</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>&copy; <span id="year"></span> Restaurant Prime. Plantilla desarrollada por Devlyst.</span>
+  </div>
+</footer>
+
+<nav class="mobile-bar" aria-label="Accesos rápidos">
+  <a href="#menu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <span>Menú</span>
+  </a>
+  <a href="#ubicacion">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.5 7-11.5A7 7 0 0 0 5 9.5C5 14.5 12 21 12 21Z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9.5" r="2.3" stroke="currentColor" stroke-width="2"/></svg>
+    <span>Cómo llegar</span>
+  </a>
+  <a href="https://wa.me/573168115599" target="_blank" rel="noopener">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.394.7 4.62 1.91 6.49L4 29l7.72-1.87A11.94 11.94 0 0 0 16 27c6.627 0 12-5.373 12-12S22.628 3 16.001 3Z" stroke="currentColor" stroke-width="1.6"/></svg>
+    <span>WhatsApp</span>
+  </a>
+</nav>
+
+<script src="restaurant.js"></script>
+</body>
+</html>
