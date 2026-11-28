@@ -1,0 +1,5 @@
+<svg width="150" height="40" viewBox="0 0 150 40" xmlns="http://www.w3.org/2000/svg">
+  <!-- Logotipo de ejemplo: reemplazar por el logo real del negocio (puede ser .svg o .png) -->
+  <text x="0" y="27" font-family="Fraunces, Georgia, serif" font-size="24" font-weight="600" fill="#F2ECDD">Nombre</text>
+  <circle cx="138" cy="10" r="4" fill="#B5551D"/>
+</svg>
