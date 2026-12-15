@@ -1,0 +1,53 @@
+/* EURELION: identidad de marca. Se carga después de los estilos de cada página. */
+:root{
+  --eu-teal:#087F8C; --eu-petrol:#075B66; --eu-turquoise:#38B7A5; --eu-white:#FFFFFF;
+  --eu-tint:#F3F9F9; --eu-ink:#3F666C;
+  --bg:var(--eu-white); --bg-base:var(--eu-white); --bg-2:var(--eu-tint); --bg-surface:var(--eu-tint);
+  --surface:var(--eu-white); --bg-card:var(--eu-white); --surface-2:var(--eu-tint); --bg-glass:var(--eu-tint);
+  --border:rgba(7,91,102,.16); --border-subtle:rgba(7,91,102,.16); --border-hover:var(--eu-turquoise);
+  --text-primary:var(--eu-petrol); --text-secondary:var(--eu-ink); --text-muted:var(--eu-ink);
+  --accent:var(--eu-teal); --accent-2:var(--eu-teal); --accent-light:var(--eu-teal);
+  --accent-glow:rgba(56,183,165,.25); --accent-dim:rgba(56,183,165,.12);
+  --tag-bg:rgba(56,183,165,.10); --tag-border:rgba(56,183,165,.35); --success:var(--eu-turquoise);
+  --shadow-sm:0 1px 3px rgba(7,91,102,.10); --shadow-md:0 8px 24px rgba(7,91,102,.12);
+  --shadow-lg:0 20px 48px rgba(7,91,102,.16); --shadow-card:0 4px 24px rgba(7,91,102,.10);
+  --shadow-glow:0 0 0 1px rgba(56,183,165,.4);
+}
+h1,h2,h3,.nav-logo-text,.logo-text,.eu-brand,.header__logo{font-family:'Sora','Inter',sans-serif}
+body::before{display:none}
+.nav,.nav.scrolled,.header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--border)}
+.nav-logo-text,.eu-brand{font-weight:700;letter-spacing:.08em}
+.eu-brand{color:var(--eu-teal);text-decoration:none;margin-right:16px}
+.header__logo{color:var(--eu-petrol)}
+
+/* Bloques oscuros: hero, pie y vistas previas */
+.hero,footer,.footer,.card-image-wrap,.card__mockup{
+  --text-primary:#fff; --text-secondary:#fff; --text-muted:#D5ECEB;
+  --accent:var(--eu-turquoise); --accent-light:var(--eu-turquoise);
+  --border:rgba(255,255,255,.22); --border-subtle:rgba(255,255,255,.22);
+  color:#fff;
+}
+.hero,footer,.footer{background:var(--eu-petrol)}
+.hero::before{display:none}
+.hero-title span,.hero__title{background:none;-webkit-text-fill-color:#fff;color:#fff}
+.hero-title .accent-word{-webkit-text-fill-color:#fff}
+.hero-eyebrow{color:#fff;background:transparent;border-color:var(--eu-turquoise)}
+.hero-eyebrow-dot{background:var(--eu-turquoise)}
+.hero .btn-primary{background:var(--eu-white);color:var(--eu-petrol)}
+.card-badge,.card__preview-badge{background:var(--eu-petrol);color:#fff}
+.card__mockup::after{background:none}
+
+/* Acentos de tarjetas y botones */
+.card--landing,.card--corp,.card--systems,.card--saas{--card-accent:var(--eu-turquoise)}
+.card--landing .card-btn,.card--corp .card-btn,.card--systems .card-btn,.card--saas .card-btn{--btn-color:var(--eu-petrol);color:var(--eu-petrol)}
+.card:hover{box-shadow:var(--shadow-lg);border-color:var(--eu-turquoise)}
+.btn-request,.filter-btn.active,.profile-monogram,.cta-section .btn-primary,.cta-inner .btn-primary{background:var(--eu-teal);color:#fff}
+.btn-request:hover,.cta-inner .btn-primary:hover,.btn-primary:not(.hero .btn-primary):hover{background:var(--eu-petrol);color:#fff}
+.hero .btn-primary:hover{background:var(--eu-turquoise);color:#062f35}
+.cta-inner h2{background:none;-webkit-text-fill-color:var(--eu-petrol)}
+.search-input:focus{border-color:var(--eu-teal);outline:2px solid var(--eu-turquoise);outline-offset:1px}
+a:focus-visible,button:focus-visible,input:focus-visible,.card:focus-visible{outline:3px solid var(--eu-turquoise);outline-offset:3px}
+a:active,button:active{filter:brightness(.9)}
+::selection{background:var(--eu-teal);color:#fff}
+@media (max-width:640px){.nav{gap:8px;padding-left:16px;padding-right:16px}.nav .nav-links{gap:12px}.nav .nav-links li:not(:last-child){display:none}}
+.profile-status{color:var(--eu-petrol)}

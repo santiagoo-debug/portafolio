@@ -1,0 +1,37 @@
+/* EURELION: sistema de movimiento. Micro 150ms, componentes 220ms, secciones 400ms. */
+:root{--t-micro:150ms;--t-ui:220ms;--t-section:400ms;--ease:cubic-bezier(.22,.61,.36,1)}
+
+/* Enlaces y controles */
+.nav,.header{transition:box-shadow var(--t-ui) var(--ease),background-color var(--t-ui) var(--ease)!important}
+.nav.scrolled{box-shadow:var(--shadow-md)}
+a,.filter-btn,.search-input{transition:color var(--t-micro) var(--ease),background-color var(--t-micro) var(--ease),border-color var(--t-micro) var(--ease),box-shadow var(--t-micro) var(--ease),transform var(--t-micro) var(--ease),filter var(--t-micro) var(--ease)!important}
+.nav-links a:not(.nav-cta){position:relative}
+.nav-links a:not(.nav-cta)::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:var(--eu-turquoise);transform:scaleX(0);transition:transform var(--t-ui) var(--ease)}
+.nav-links a:not(.nav-cta):hover::after{transform:scaleX(.5)}
+.nav-links a.active::after,.nav-links a[aria-current]::after{transform:scaleX(1)}
+
+/* Botones: elevación leve y respuesta al pulsar */
+.btn-primary,.btn-request,.btn-demo,.btn-secondary,.btn-outline{transform:none}
+.btn-primary:hover,.btn-request:hover,.btn-demo:hover,.btn-secondary:hover,.btn-outline:hover{transform:translateY(-1px)}
+.btn-primary:active,.btn-request:active,.btn-demo:active,.btn-secondary:active,.btn-outline:active,.filter-btn:active,.card-btn:active{transform:scale(.98)}
+button:disabled,[aria-disabled="true"]{opacity:.5;cursor:not-allowed;transform:none!important}
+
+/* Tarjetas y bloques */
+.card,.story-block,.approach-item{transition:opacity var(--t-section) var(--ease),transform var(--t-ui) var(--ease),box-shadow var(--t-ui) var(--ease),border-color var(--t-ui) var(--ease)!important}
+.card:hover{transform:translateY(-3px)}
+.card::after,.card-image-placeholder,.card__mockup>*{transition:opacity var(--t-ui) var(--ease),transform var(--t-ui) var(--ease)!important}
+.card:hover .card-image-placeholder,.card:hover .card__mockup>*{transform:none}
+
+/* Entrada de secciones */
+.reveal:not(.visible){opacity:0;transform:translateY(12px)}
+.reveal:not(.card){transition:opacity var(--t-section) var(--ease),transform var(--t-section) var(--ease)!important}
+.reveal-delay-1,.reveal-delay-2,.reveal-delay-3,.reveal-delay-4{transition-delay:0s!important}
+.hero-eyebrow,.hero-title,.hero-subtitle,.hero-actions{animation-duration:var(--t-section)!important;animation-delay:0s!important;animation-timing-function:var(--ease)!important}
+.hero-eyebrow-dot,.status-dot{animation:none!important}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal,.reveal:not(.visible),.card,.hero-eyebrow,.hero-title,.hero-subtitle,.hero-actions,.profile-card{opacity:1!important;transform:none!important}
+  .card:hover,a:hover,button:hover,a:active,button:active{transform:none!important}
+}
